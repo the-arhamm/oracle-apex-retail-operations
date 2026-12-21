@@ -1,4 +1,13 @@
+<div align="center">
+
 # Retail Operations System
+
+![Oracle APEX](https://img.shields.io/badge/Oracle%20APEX-C74634?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle Database](https://img.shields.io/badge/Oracle%20Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-0F4C75?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-2E7D32?style=for-the-badge)
+
+</div>
 
 An inventory, point of sale and reporting system built with Oracle APEX, Oracle Database and PL/SQL.
 
@@ -36,6 +45,7 @@ Stock is never edited directly from a page. Every movement goes through the `pkg
 | `database/04_views.sql` | Dashboard and report views |
 | `database/05_sample_data.sql` | Fictional sample data |
 | `reports/report_queries.sql` | Daily, monthly, stock ledger and returns queries |
+| `reports/customer_and_reorder_reports.sql` | Top customers, reorder suggestions, slow moving stock and category margin |
 | `apex/APP_BLUEPRINT.md` | APEX pages, processes, validations and roles |
 
 ## Data model
