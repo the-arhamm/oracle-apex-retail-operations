@@ -43,6 +43,7 @@ Stock is never edited directly from a page. Every movement goes through the `pkg
 | `database/02_packages.sql` | `pkg_retail` business logic |
 | `database/03_triggers.sql` | Audit log triggers |
 | `database/04_views.sql` | Dashboard and report views |
+| `database/06_indexes.sql` | Performance indexes for pages and reports |
 | `database/05_sample_data.sql` | Fictional sample data |
 | `reports/report_queries.sql` | Daily, monthly, stock ledger and returns queries |
 | `reports/customer_and_reorder_reports.sql` | Top customers, reorder suggestions, slow moving stock and category margin |
