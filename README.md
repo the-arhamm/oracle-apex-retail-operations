@@ -25,6 +25,7 @@ This repository holds the database layer of the system and the APEX page bluepri
 8. Stock ledger report. Every purchase, sale and return traced per product.
 9. Returns summary.
 10. Audit log. Insert, update and delete tracked with user and timestamp.
+11. Supplier purchase summary. Spend by supplier and orders awaiting receipt (`reports/supplier_purchase_summary.sql`).
 
 ## How stock stays correct
 
