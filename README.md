@@ -26,6 +26,7 @@ This repository holds the database layer of the system and the APEX page bluepri
 9. Returns summary.
 10. Audit log. Insert, update and delete tracked with user and timestamp.
 11. Supplier purchase summary. Spend by supplier and orders awaiting receipt (`reports/supplier_purchase_summary.sql`).
+12. Payment method summary. Cash, card and bank totals by method and cashier (`reports/payment_method_summary.sql`).
 
 ## How stock stays correct
 
