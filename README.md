@@ -27,6 +27,7 @@ This repository holds the database layer of the system and the APEX page bluepri
 10. Audit log. Insert, update and delete tracked with user and timestamp.
 11. Supplier purchase summary. Spend by supplier and orders awaiting receipt (`reports/supplier_purchase_summary.sql`).
 12. Payment method summary. Cash, card and bank totals by method and cashier (`reports/payment_method_summary.sql`).
+13. Stock movement summary. Quantity in, quantity out and net movement by movement type and category (`reports/stock_movement_summary.sql`).
 
 ## How stock stays correct
 
@@ -49,6 +50,7 @@ Stock is never edited directly from a page. Every movement goes through the `pkg
 | `database/05_sample_data.sql` | Fictional sample data |
 | `reports/report_queries.sql` | Daily, monthly, stock ledger and returns queries |
 | `reports/customer_and_reorder_reports.sql` | Top customers, reorder suggestions, slow moving stock and category margin |
+| `reports/stock_movement_summary.sql` | Stock quantity in, out and net movement by type and category |
 | `apex/APP_BLUEPRINT.md` | APEX pages, processes, validations and roles |
 
 ## Data model
