@@ -55,6 +55,7 @@ Stock is never edited directly from a page. Every movement goes through the `pkg
 | `reports/stock_movement_summary.sql` | Stock quantity in, out and net movement by type and category |
 | `reports/top_selling_products_this_month.sql` | Top 10 products by revenue in the current calendar month |
 | `reports/sales_by_category_this_month.sql` | Sales by category in the current calendar month |
+| `reports/reorder_value.sql` | Low stock products with quantity to order and estimated cost |
 | `apex/APP_BLUEPRINT.md` | APEX pages, processes, validations and roles |
 
 ## Data model
